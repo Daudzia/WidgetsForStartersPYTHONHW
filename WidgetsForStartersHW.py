@@ -1,0 +1,20 @@
+from tkinter import *
+def multiply():
+    num1 = float(e1.get())
+    num2 = float(e2.get())
+    ans = num1 * num2
+    res_label.config(text="The Product is: " + str(ans))
+root = Tk()
+root.title("Multiplication App")
+root.geometry(('300x200'))
+Label(root, text="Number 1:").grid(row=0, column=0)
+e1 = Entry(root)
+e1.grid(row=0, column=1)
+Label(root, text="Number 2:").grid(row=1, column=0)
+e2 = Entry(root)
+e2.grid(row=1, column=1)
+btn = Button(root, text="Find Product", command=multiply)
+btn.grid(row=2, column=0, columnspan=2)
+res_label = Label(root, text="")
+res_label.grid(row=3, column=0, columnspan=2)
+root.mainloop()
